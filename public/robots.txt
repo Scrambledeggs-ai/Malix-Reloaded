@@ -1,0 +1,6 @@
+# Motor Agéntico — cockpit personal localhost-first.
+# No queremos indexación pública aunque Motor termine en un Worker público.
+# Si un miembro decide compartir su URL, lo hace explícitamente vía OG card,
+# no por crawl de bots.
+User-agent: *
+Disallow: /

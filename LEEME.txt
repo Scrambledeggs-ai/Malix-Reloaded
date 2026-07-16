@@ -1,0 +1,72 @@
+==========================================================
+  MOTOR AGÉNTICO
+  Tu cockpit de IA, en una sola pantalla — Imperio Agéntico
+==========================================================
+
+QUÉ ES
+  Un tablero que corre en TU computadora y junta toda tu
+  actividad de IA (Claude, ChatGPT, Codex, Obsidian…) en una
+  sola pantalla: cuánto gastas, tu ROI real, tu racha de días
+  activos y más.
+  100% local · solo lectura · tu data NUNCA sale de tu máquina.
+
+
+----------------------------------------------------------
+  INSTALARLO  —  3 minutos, sin saber nada técnico
+----------------------------------------------------------
+
+  1) Extrae el ZIP que descargaste a una carpeta:
+        • Windows: clic derecho → "Extraer todo…"
+          (el doble clic solo lo abre para mirar, NO lo extrae)
+        • Mac: doble clic
+     Si ya estás viendo esta carpeta extraída, listo.
+
+  2) Abre tu agente de IA con terminal. Sirve cualquiera:
+        • Claude Code   (recomendado) → claude.ai/download
+        • Codex
+        • Cursor u otro agente que pueda correr comandos
+
+  3) Arrastra el archivo   INSTALAR.md   (está en esta
+     carpeta) al chat del agente.
+
+  4) Escribe una sola palabra:
+
+            instalalo
+
+  5) Listo. El agente hace todo solo y te abre el tablero en:
+
+            http://localhost:8081
+
+
+----------------------------------------------------------
+  USARLO
+----------------------------------------------------------
+
+  • Si ya venías usando Claude Code, entras directo a tu
+    tablero con tus datos (verás un aviso opcional para
+    personalizarlo en 90 segundos). Si empiezas de cero, te
+    recibe un asistente de 7 pasos: tu nombre, qué
+    herramientas usas, y cuánto vale tu hora.
+
+  • Después ves tu tablero real:
+        – Gasto en IA y tu ROI real
+        – Tu racha de días activos
+        – Tu actividad, proyectos y skills
+        – La Revisión del Sueño (un análisis de tu IA cada
+          mañana)
+
+  • Para volver a abrirlo otro día, pídele a tu agente:
+            "abre el Motor Agéntico"
+
+  • Para refrescar los números con tu actividad más reciente:
+            "actualiza los datos del Motor"
+
+
+----------------------------------------------------------
+
+  ¿Algo no anduvo? Escríbenos en la comunidad de Imperio
+  Agéntico y te ayudamos.
+
+  Detalle técnico completo:  README.md
+
+==========================================================

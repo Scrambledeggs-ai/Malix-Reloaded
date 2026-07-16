@@ -1,0 +1,25 @@
+{
+  "name": "Malix — Cockpit de IA para Linux",
+  "short_name": "Malix",
+  "description": "Cockpit operativo local para tu stack de IA. Sesiones, costos, skills y memoria en un solo panel.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#F5B301",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["productivity", "developer", "utilities"],
+  "lang": "es"
+}
